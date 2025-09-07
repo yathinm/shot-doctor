@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.ipynb_checkpoints/
+
+# Virtual envs
+venv/
+.venv*/
+ENV/
+env/
+
+# Data & outputs
+data/
+output/
+models/
+
+# IDE
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Build/Cache
+build/
+dist/
+.eggs/
+*.egg-info/
+.ruff_cache/
+.pytype/
+.mypy_cache/
+pytest_cache/
+
+# Media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.gif
+*.jpg
+*.jpeg
+*.png
